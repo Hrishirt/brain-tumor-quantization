@@ -11,11 +11,11 @@ Compact VGG-style CNN trained from scratch on 224×224 MRI scans.
 
 ## Results
 
-| Model | Size (KB) | Latency (ms) | Speedup | Compression |
-|-------|-----------|--------------|---------|-------------|
-| FP32  | 584.8     | 1.53         | 1.0×    | 1.0×        |
-| PTQ   | 159.9     | 0.57         | 2.7×    | 3.7×        |
-| QAT   | 159.9     | 0.57         | 2.7×    | 3.7×        |
+| Model | Size (KB) | Latency (ms) | Speedup | Compression | Accuracy |
+|-------|-----------|--------------|---------|-------------|----------|
+| FP32  | 584.8     | 1.53         | 1.0×    | 1.0×        | 87.99%   |
+| PTQ   | 159.9     | 0.57         | 2.7×    | 3.7×        | 88.02%   |
+| QAT   | 159.9     | 0.57         | 2.7×    | 3.7×        | 88.14%   |
 
 ## Techniques
 - **PTQ** — Static INT8 quantization with calibration. No retraining required.
