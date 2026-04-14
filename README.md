@@ -1,5 +1,3 @@
-# brain-tumor-quantization
-
 # Brain Tumor Quantization
 
 Exploring model compression techniques on a VGG-style brain tumor MRI classifier using PyTorch.
